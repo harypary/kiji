@@ -1,6 +1,16 @@
 {
-  "checked_at": "2026-11-29T02:52:01.632058+00:00",
+  "checked_at": "2026-11-30T03:10:04.055692+00:00",
   "offers": {
+    "campustop": {
+      "note": "",
+      "ok": true,
+      "signature": "7d86b48acdec123e",
+      "sigv": 2,
+      "slug": "campustop",
+      "token_count": 1,
+      "ts": "2026-11-30T03:10:04.055815+00:00",
+      "values": []
+    },
     "dmm-eikaiwa": {
       "note": "",
       "ok": true,
@@ -8,7 +18,7 @@
       "sigv": 2,
       "slug": "dmm-eikaiwa",
       "token_count": 17,
-      "ts": "2026-11-29T02:52:01.632216+00:00",
+      "ts": "2026-11-30T03:10:04.055815+00:00",
       "values": [
         {
           "amount": 1745.0,
@@ -29,7 +39,7 @@
       "sigv": 2,
       "slug": "joho-labo",
       "token_count": 5,
-      "ts": "2026-11-29T02:52:01.632216+00:00",
+      "ts": "2026-11-30T03:10:04.055815+00:00",
       "values": []
     },
     "nativecamp": {
@@ -39,7 +49,7 @@
       "sigv": 2,
       "slug": "nativecamp",
       "token_count": 27,
-      "ts": "2026-11-29T02:52:01.632216+00:00",
+      "ts": "2026-11-30T03:10:04.055815+00:00",
       "values": [
         {
           "amount": 6800.0,
@@ -55,7 +65,17 @@
       "sigv": 2,
       "slug": "strategy-career",
       "token_count": 0,
-      "ts": "2026-11-29T02:52:01.632216+00:00",
+      "ts": "2026-11-30T03:10:04.055815+00:00",
+      "values": []
+    },
+    "toukobe": {
+      "note": "金額が1つも見つかりません",
+      "ok": false,
+      "signature": "",
+      "sigv": 2,
+      "slug": "toukobe",
+      "token_count": 0,
+      "ts": "2026-11-30T03:10:04.055815+00:00",
       "values": []
     }
   }
