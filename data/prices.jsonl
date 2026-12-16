@@ -25,3 +25,4 @@
 {"note": "", "ok": true, "signature": "7d86b48acdec123e", "sigv": 2, "slug": "campustop", "token_count": 1, "ts": "2026-11-11T01:44:12.084433+00:00", "values": []}
 {"note": "", "ok": true, "signature": "e80aad1a666a4e74", "sigv": 2, "slug": "dmm-eikaiwa", "token_count": 11, "ts": "2026-12-15T15:56:20.548152+00:00", "values": [{"amount": 22880.0, "confidence": "low", "label": "プラスネイティブプラン"}]}
 {"note": "", "ok": true, "signature": "ce54054ad3c059c2", "sigv": 2, "slug": "joho-labo", "token_count": 8, "ts": "2026-12-15T15:56:20.548152+00:00", "values": []}
+{"note": "", "ok": true, "signature": "b0b79e5f8b928cf6", "sigv": 2, "slug": "dmm-eikaiwa", "token_count": 11, "ts": "2026-12-16T09:42:54.433133+00:00", "values": [{"amount": 22880.0, "confidence": "low", "label": "プラスネイティブプラン"}]}
